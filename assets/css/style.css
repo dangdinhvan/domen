@@ -1163,11 +1163,20 @@ a {
     display: flex;
   }
 
+  .section {
+    padding: 3.5rem 0;
+  }
+
+  .section-header {
+    margin-bottom: 2rem;
+  }
+
   .hero-grid,
   .solution-grid,
   .calculator-shell,
   .contact-grid {
     grid-template-columns: 1fr;
+    gap: 2rem;
   }
 
   .cards-3 {
@@ -1180,12 +1189,141 @@ a {
 }
 
 @media (max-width: 640px) {
+  html {
+    font-size: 16.5px;
+  }
+
+  .container {
+    width: calc(100% - 1.5rem);
+  }
+
+  .header-inner {
+    min-height: 64px;
+  }
+
   .hero {
-    padding: 3rem 0;
+    padding: 1.75rem 0 2.25rem;
+  }
+
+  .hero-grid {
+    gap: 1.5rem;
+  }
+
+  .eyebrow {
+    font-size: 0.85rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .hero h1 {
+    font-size: 1.95rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .hero-lead {
+    font-size: 1.03rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .hero-cta {
+    gap: 0.65rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-cta .btn {
+    width: 100%;
   }
 
   .hero-stats {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.85rem;
+    padding-top: 1.15rem;
+  }
+
+  .stat-item strong {
+    font-size: 1.2rem;
+  }
+
+  .stat-item span {
+    font-size: 0.88rem;
+  }
+
+  .section {
+    padding: 2.35rem 0;
+  }
+
+  .section-header {
+    margin-bottom: 1.35rem;
+    text-align: left;
+  }
+
+  .section-header h2 {
+    font-size: 1.62rem;
+    margin-bottom: 0.55rem;
+  }
+
+  .section-header p {
+    font-size: 1rem;
+  }
+
+  .cards-3,
+  .steps-grid,
+  .contact-channels,
+  .faq-list {
+    gap: 0.9rem;
+  }
+
+  .advisor-card,
+  .feature-card,
+  .testimonial-card,
+  .solution-panel,
+  .calculator-shell,
+  .calc-result-card,
+  .step-card,
+  .contact-form-wrap {
+    padding: 1.25rem;
+  }
+
+  .solution-grid,
+  .calculator-shell,
+  .contact-grid {
+    gap: 1.25rem;
+  }
+
+  .feature-card h3,
+  .step-card h3,
+  .solution-info h3 {
+    font-size: 1.15rem;
+  }
+
+  .feature-card p,
+  .testimonial-card p,
+  .step-card p,
+  .solution-info p,
+  .solution-list,
+  .advisor-highlights,
+  .advisor-quote,
+  .faq-content {
+    font-size: 0.98rem;
+  }
+
+  .solution-tabs {
+    justify-content: flex-start;
+    gap: 0.5rem;
+    margin-bottom: 1.15rem;
+  }
+
+  .tab-btn {
+    padding: 0.58rem 0.9rem;
+    font-size: 0.9rem;
+  }
+
+  .faq-trigger {
+    padding: 1rem 1.1rem;
+    font-size: 1rem;
+  }
+
+  .faq-content {
+    padding: 0 1.1rem 1rem;
   }
 
   .steps-grid,
@@ -1193,15 +1331,43 @@ a {
     grid-template-columns: 1fr;
   }
 
+  .field label {
+    font-size: 0.94rem;
+  }
+
+  .field input,
+  .field select,
+  .field textarea {
+    font-size: 1rem;
+    padding: 0.78rem 0.9rem;
+  }
+
+  .site-footer {
+    padding: 2.25rem 0 4.25rem;
+  }
+
   .footer-inner {
     flex-direction: column;
+    gap: 1.5rem;
+    padding-bottom: 1.25rem;
   }
 
   .footer-links {
     gap: 2rem;
   }
 
+  .footer-note,
+  .footer-links a,
+  .footer-bottom {
+    font-size: 0.9rem;
+  }
+
   .header-actions .btn-sm {
     display: none;
+  }
+
+  .floating-actions {
+    left: 0.85rem;
+    bottom: 0.85rem;
   }
 }
