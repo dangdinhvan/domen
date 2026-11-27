@@ -1015,7 +1015,7 @@ a {
 .site-footer {
   background: var(--navy-950);
   color: rgba(255, 255, 255, 0.82);
-  padding: 3.5rem 0 1.75rem;
+  padding: 3.5rem 0 4.5rem;
 }
 
 .footer-inner {
@@ -1068,15 +1068,15 @@ a {
   color: rgba(255, 255, 255, 0.56);
 }
 
-/* Floating Actions */
+/* Floating Actions (đặt góc dưới trái để tránh trùng badge Netlify ở góc dưới phải) */
 .floating-actions {
   position: fixed;
-  right: 1.25rem;
+  left: 1.25rem;
   bottom: 1.25rem;
   z-index: 90;
   display: flex;
   flex-direction: column;
-  align-items: flex-end;
+  align-items: flex-start;
   gap: 0.65rem;
 }
 
