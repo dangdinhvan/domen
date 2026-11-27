@@ -206,7 +206,9 @@ a {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
+  padding: 0.78rem 1.35rem;
   font-family: inherit;
+  font-size: 0.95rem;
   font-weight: 600;
   border-radius: var(--radius-sm);
   border: 1.5px solid transparent;
@@ -669,6 +671,13 @@ a {
   box-shadow: var(--shadow-md);
 }
 
+.calc-left,
+.calc-right,
+.solution-info,
+.solution-metrics {
+  min-width: 0;
+}
+
 .calc-left h2 {
   font-family: var(--font-serif);
   font-size: 1.8rem;
@@ -689,8 +698,10 @@ a {
 
 .form-group label {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
-  gap: 1rem;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
   font-size: 0.94rem;
   font-weight: 500;
   margin-bottom: 0.5rem;
@@ -698,6 +709,7 @@ a {
 
 .form-group label strong {
   color: var(--navy-900);
+  white-space: nowrap;
 }
 
 .form-group input[type="range"] {
@@ -1287,6 +1299,33 @@ a {
   .calculator-shell,
   .contact-grid {
     gap: 1.25rem;
+  }
+
+  .calc-left h2 {
+    font-size: 1.55rem;
+  }
+
+  .calc-left > p {
+    margin-bottom: 1.15rem;
+    font-size: 0.98rem;
+  }
+
+  .calc-form {
+    gap: 1rem;
+  }
+
+  .form-group label {
+    font-size: 0.96rem;
+  }
+
+  .calc-sub-grid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    padding: 0.85rem 0;
+  }
+
+  .solution-info .btn {
+    width: 100%;
   }
 
   .feature-card h3,
