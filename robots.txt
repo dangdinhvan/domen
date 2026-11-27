@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://domen-baohiem.netlify.app/sitemap.xml
